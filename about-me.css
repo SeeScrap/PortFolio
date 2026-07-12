@@ -1,0 +1,321 @@
+/* Page-specific tweaks for About me.
+   Most styling now lives in main.css (.page-head, .about-grid, .card, .info-table). */
+
+.info-table th {
+    /* keep the label column from wrapping on small screens */
+    white-space: nowrap;
+}
+
+/* ===========================================================
+   Experience — text card left, KK Supply image right
+   (same 2-column layout as Learning Style)
+   =========================================================== */
+.exp-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 44px;
+    align-items: center;
+}
+
+.exp-image {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.exp-below {
+    /* same width as one grid column (50% minus half the 44px gap), centered */
+    max-width: calc(50% - 22px);
+    margin: 22px auto 0;
+}
+
+@media (max-width: 860px) {
+    .exp-below {
+        max-width: 100%;
+    }
+}
+
+.exp-image img {
+    width: 100%;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    box-shadow: var(--card-glow);
+    display: block;
+}
+
+@media (max-width: 860px) {
+    .exp-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+}
+
+/* ===========================================================
+   Certificates gallery + lightbox
+   =========================================================== */
+.cert-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    align-items: start;
+}
+
+@media (max-width: 900px) {
+    .cert-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 520px) {
+    .cert-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.cert-subhead {
+    font-family: 'Poppins', 'Segoe UI', sans-serif;
+    font-size: clamp(1.6rem, 3.5vw, 2.2rem);
+    font-weight: 700;
+    text-align: center;
+    margin: 56px 0 28px;
+}
+
+/* A centered gallery (used when a group has fewer cards than a full row) */
+.cert-center {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 28px;
+}
+
+.cert-center .cert-card {
+    width: 330px;
+    max-width: 100%;
+}
+
+.cert-card {
+    margin: 0;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--card-glow);
+    overflow: hidden;
+    transition: transform .25s;
+}
+
+.cert-card:hover {
+    transform: translateY(-5px);
+}
+
+.cert-thumb {
+    background: var(--surface-2);
+    overflow: hidden;
+}
+
+.cert-thumb img {
+    width: 100%;
+    height: auto;
+    display: block;
+    cursor: zoom-in;
+    transition: transform .3s;
+}
+
+.cert-card:hover .cert-thumb img {
+    transform: scale(1.04);
+}
+
+.cert-card figcaption {
+    padding: 14px 16px;
+    text-align: center;
+    font-size: .9rem;
+    color: var(--muted);
+}
+
+/* Lightbox */
+.lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 300;
+    display: none;
+    place-items: center;
+    padding: 24px;
+    background: rgba(0, 0, 0, .88);
+    backdrop-filter: blur(4px);
+    cursor: zoom-out;
+}
+
+.lightbox.open {
+    display: grid;
+}
+
+.lightbox img {
+    max-width: 94vw;
+    max-height: 90vh;
+    border-radius: 12px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, .6);
+}
+
+.exp-card .exp-when {
+    display: inline-block;
+    margin-bottom: 16px;
+    padding: 4px 12px;
+    border-radius: 999px;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    color: var(--accent-2);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.exp-card p {
+    color: var(--muted);
+}
+
+.exp-list {
+    margin-top: 6px;
+    padding-left: 1.2em;
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+.exp-list li {
+    margin-bottom: 8px;
+}
+
+/* ===========================================================
+   Learning Style — text card + code-editor scene
+   =========================================================== */
+.learning-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 44px;
+    align-items: center;
+}
+
+/* --- Fake code editor window --- */
+.ls-scene {
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.code-window {
+    background: #1e1e2e;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: var(--card-glow);
+}
+
+.code-bar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 14px;
+    background: #181825;
+    border-bottom: 1px solid #2a2a3c;
+}
+
+.code-bar .dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.code-bar .dot.red {
+    background: #ff5f57;
+}
+
+.code-bar .dot.yellow {
+    background: #febc2e;
+}
+
+.code-bar .dot.green {
+    background: #28c840;
+}
+
+.code-bar .code-file {
+    margin-left: 10px;
+    font-size: 12px;
+    color: #9aa0b4;
+    font-family: 'Consolas', 'Courier New', monospace;
+}
+
+.code-body {
+    margin: 0;
+    padding: 16px 18px;
+    background: #1e1e2e;
+    color: #cdd6f4;
+    font-family: 'Consolas', 'Courier New', monospace;
+    font-size: 12.5px;
+    line-height: 1.7;
+    overflow-x: auto;
+}
+
+.code-body code {
+    white-space: pre;
+}
+
+/* syntax colors */
+.code-body .c-kw {
+    color: #c586c0;
+}
+
+.code-body .c-fn {
+    color: #dcdcaa;
+}
+
+.code-body .c-str {
+    color: #ce9178;
+}
+
+.code-body .c-num {
+    color: #b5cea8;
+}
+
+/* --- Desk bars + character stickers --- */
+.ls-desk {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.ls-desk::before {
+    content: "";
+    width: 62%;
+    height: 14px;
+    background: var(--surface-2);
+    border-radius: 999px;
+}
+
+.ls-desk::after {
+    content: "";
+    width: 36%;
+    height: 12px;
+    background: var(--surface-2);
+    border-radius: 999px;
+}
+
+.ls-char {
+    position: absolute;
+    bottom: -4px;
+    font-size: 54px;
+    line-height: 1;
+    filter: drop-shadow(0 6px 10px rgba(0, 0, 0, .4));
+}
+
+.ls-char-left {
+    left: 4px;
+}
+
+.ls-char-right {
+    right: 4px;
+}
+
+@media (max-width: 860px) {
+    .learning-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+}

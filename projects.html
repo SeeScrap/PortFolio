@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects — Jeno</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="main.css" />
+    <link rel="stylesheet" href="projects.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="theme.js"></script>
+    <script src="title-anim.js"></script>
+</head>
+
+<body>
+    <nav>
+        <div class="logo">
+            <img src="photo/Logo.png" alt="Logo" />
+        </div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about_me.html">About me</a>
+            <a href="projects.html" class="active">Projects</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="auth-links">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24" width="24" height="24"
+                aria-label="Toggle theme">
+                <path
+                    d="M21.75 15.32a.75.75 0 0 0-1.075-.854 7 7 0 0 1-9.96-7.969.75.75 0 0 0-1.068-.854A8.5 8.5 0 1 0 21.75 15.32Z" />
+            </svg>
+        </div>
+    </nav>
+
+    <div class="page-head">
+        <h1>My <span class="accent-text">Projects</span></h1>
+        <p>A selection of things I've built</p>
+    </div>
+
+    <section class="section" style="padding-top: 30px;">
+        <div class="container">
+            <div class="projects-grid">
+
+                <article class="project-card" role="button" tabindex="0" data-aos="fade-up" data-aos-offset="120">
+                    <div class="project-thumb">🌐</div>
+                    <div class="project-body">
+                        <h3>KK Web Application</h3>
+                        <p>เว็บแอปที่สร้างให้ธุรกิจจริง — จัดการงานซ่อม &amp; ระบบเงินเดือน</p>
+                        <ul class="tag-list">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                        </ul>
+                        <span class="project-more">View details →</span>
+                    </div>
+
+                    <div class="project-detail" hidden>
+                        <!-- KK Repair (video right) -->
+                        <div class="game-block gb-video-right" data-video="KKงานซ้อม.mp4">
+                            <div class="gb-text">
+                                <h2 class="gb-title">KK Repair</h2>
+                                <ul class="tag-list">
+                                    <li>Web App</li>
+                                    <li>Repair</li>
+                                    <li>Gmail</li>
+                                </ul>
+                                <p class="gb-desc">Web Application นี้ ใช้เก็บข้อมูลงานซ่อมที่เข้ามา เปลี่ยนจากการตามงานผ่านบิลที่ลูกค้าแจ้งซ่อม
+                                    เป็นการจัดการข้อมูลในระบบแทน โดยมี interface ที่เข้าใจง่าย บอกสถานะงานซ่อม ใครเป็นผู้รับงาน
+                                    เมื่อซ่อมเสร็จและเปลี่ยนสถานะเป็น “ซ่อมเสร็จแล้ว” ระบบจะแจ้งลูกค้าผ่าน Gmail โดยบอกทั้งอาการที่เสีย,
+                                    ระยะเวลาที่ซ่อม และค่าบริการ</p>
+                            </div>
+                            <div class="gb-video"></div>
+                        </div>
+
+                        <!-- KK Salary (video left) -->
+                        <div class="game-block gb-video-left" data-video="KKเงินเดือน.mp4">
+                            <div class="gb-text">
+                                <h2 class="gb-title">KK Salary</h2>
+                                <ul class="tag-list">
+                                    <li>Web App</li>
+                                    <li>Salary</li>
+                                    <li>Report</li>
+                                </ul>
+                                <p class="gb-desc">Web Application นี้แสดงรายได้ของพนักงานทั้งหมดของบริษัท จากการกรอกข้อมูลในแต่ละเดือน
+                                    สามารถดูผลรวมของทั้งปีได้ และดูแบบรายบุคคลได้ ระบบยังสามารถคำนวณรายรับได้เอง เพียงแค่กรอกข้อมูลตามประเภทที่จำแนกไว้
+                                    ซึ่งระบบมี 2 เวอร์ชัน คือสำหรับผู้จัดการและสำหรับพนักงานบัญชี</p>
+                            </div>
+                            <div class="gb-video"></div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" role="button" tabindex="0" data-aos="fade-up" data-aos-offset="120"
+                    data-aos-delay="100">
+                    <div class="project-thumb">🎮</div>
+                    <div class="project-body">
+                        <h3>Roblox Game</h3>
+                        <p>เกม Roblox ที่สร้างร่วมกับเพื่อน — ผ่านด่าน obby &amp; เรื่องราวมิตรภาพ</p>
+                        <ul class="tag-list">
+                            <li>Roblox</li>
+                            <li>Lua</li>
+                            <li>3D Model</li>
+                            
+                        </ul>
+                        <span class="project-more">View details →</span>
+                    </div>
+
+                    <div class="project-detail" hidden>
+                        <!-- Game 1: Jumping (video right) -->
+                        <div class="game-block gb-video-right" data-video="jumping.mp4"
+                            data-link="https://www.roblox.com/games/7596839331/jumping">
+                            <div class="gb-text">
+                                <h2 class="gb-title">Jumping Game</h2>
+                                <ul class="tag-list">
+                                    <li>Obby</li>
+                                    <li>Roblox</li>
+                                </ul>
+                                <p class="gb-desc">เกมแนว obby สร้างขึ้นเมื่อปี 2021
+                                    ซึ่งได้แรงบันดาลใจมาจากเกม Tower of Hell ใน Roblox</p>
+                                <p class="gb-desc"> เมื่อผู้เล่น เล่นผ่านด่านเข้าไป เกมจะยิ่งยากมากขึ้น ระบบจะเน้นให้ผู้เล่นต้องหาทางไปต่อ โดยต้องหลบหลีกสิ่งกีดขวาง
+                                    เมื่อผู้เล่นเอาชีวิตไม่รอด ต้องกลับมาเริ่มต้นใหม่ โดยจะมีจุด checkpoint ให้ผู้เล่นไม่ต้องเริ่มต้นจากศูนย์</p>
+                                <p class="gb-hint">Click on the video to open the game&nbsp;⟶</p>
+                            </div>
+                            <div class="gb-video"></div>
+                        </div>
+
+                        <!-- Game 2: My friend story (video left) -->
+                        <div class="game-block gb-video-left" data-video="my%20friend%20story.mp4"
+                            data-link="https://www.roblox.com/games/10863324699/Getter-story">
+                            <div class="gb-text">
+                                <h2 class="gb-title">My friend story</h2>
+                                <ul class="tag-list">
+                                    <li>Roblox</li>
+                                    <li>Story</li>
+                                </ul>
+                                <p class="gb-desc">Project นี้ไม่ใช่เกม แต่เป็นสถานที่ ที่บอกเล่าเรื่องราวเกี่ยวกับผมและเพื่อนคนหนึ่งที่ร่วมทางมาด้วยกันตั้งแต่วัยเด็ก
+                                    — เราช่วยกันสร้างเกม Roblox, หา content สนุกๆ, จังหวะตลกๆช่วงที่คอมค้าง, นั่งเรียนเขียนโปรแกรมด้วยกัน
+                                    ความทรงจำเหล่านี้ ยังคงอยู่ให้ทุกคนได้เข้ามาเยี่ยมชมในเกม</p>
+                                <p class="gb-hint">⟵&nbsp;Click on the video to open the game</p>
+                            </div>
+                            <div class="gb-video"></div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" role="button" tabindex="0" data-aos="fade-up" data-aos-offset="120"
+                    data-aos-delay="200">
+                    <div class="project-thumb">🌱</div>
+                    <div class="project-body">
+                        <h3>Smart Farm Project</h3>
+                        <p>ระบบควบคุมอุณหภูมิ ความชื้น และปริมาณน้ำในโดมเพาะปลูกโดยมี IoT เป็นองค์ประกอบหลัก</p>
+                        <ul class="tag-list">
+                            <li>Python</li>
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                        </ul>
+                        <span class="project-more">View details →</span>
+                    </div>
+
+                    <div class="project-detail" hidden>
+                        <!-- ส่วนที่ 1 — ข้อความซ้าย / รูปขวา -->
+                        <div class="game-block gb-video-right" data-image="photo/Smart-Farm-1.png">
+                            <div class="gb-text">
+                                <h2 class="gb-title">Smart Farm Project</h2>
+                                <ul class="tag-list">
+                                    <li>IoT</li>
+                                    <li>Sensor</li>
+                                    <li>Web App</li>
+                                </ul>
+                                <p class="gb-desc">ระบบ Smart Farm ที่ควบคุมทั้งอุณหภูมิ ความชื้น ปริมาณน้ำ
+                                    จนถึงการรายงานสภาพอากาศภายในโดมเพาะปลูก ผ่านระบบ IoT ที่จะส่งข้อมูลไปยัง Server</p>
+                            </div>
+                            <div class="gb-video"></div>
+                        </div>
+
+                        <!-- ส่วนที่ 2 — รูปซ้าย / ข้อความขวา -->
+                        <div class="game-block gb-video-left" data-image="photo/Smart-Farm-2.png">
+                            <div class="gb-text">
+                                <h2 class="gb-title">ความเสถียรของระบบ</h2>
+                                <p class="gb-desc">ระบบเน้นความเสถียรในการทำงาน เมื่อเจอ Error ระบบต้องสามารถทำงานต่อไปได้
+                                    โดยข้ามปัญหานั้นและแจ้งเตือนเป็น Log ซึ่งสามารถดูผ่าน WebApp ได้</p>
+                            </div>
+                            <div class="gb-video"></div>
+                        </div>
+
+                        <!-- ส่วนที่ 3 — ข้อความซ้าย / รูปขวา -->
+                        <div class="game-block gb-video-right" data-image="photo/Smart-Farm-3.png">
+                            <div class="gb-text">
+                                <h2 class="gb-title">ความแม่นยำ &amp; ระบบอัตโนมัติ</h2>
+                                <ul class="gb-list">
+                                    <li>ค่าจาก sensor ต่างๆ มีการคำนวณหาค่าเฉลี่ย เพื่อให้ได้ค่าที่แม่นยำที่สุด</li>
+                                    <li>ควบคุมอุณหภูมิอัตโนมัติเมื่ออุณหภูมิสูงเกินค่าที่กำหนดไว้</li>
+                                </ul>
+                            </div>
+                            <div class="gb-video"></div>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Project detail modal -->
+    <div class="modal-overlay" id="projectModal" hidden>
+        <div class="modal" role="dialog" aria-modal="true">
+            <div class="modal-body" id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Jeno</h4>
+                    <p>Front-end developer from Thailand, building websites and learning every day.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Navigate</h4>
+                    <a href="index.html">Home</a>
+                    <a href="about_me.html">About me</a>
+                    <a href="projects.html">Projects</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Built with</h4>
+                    <p>HTML · CSS · JavaScript</p>
+                    <p>AOS · Google Fonts</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Find me</h4>
+                    <a href="https://www.youtube.com/@seescrapgamer" target="_blank" rel="noopener">YouTube</a>
+                    <a href="https://www.tiktok.com/@see_scrap" target="_blank" rel="noopener">TikTok</a>
+                    <a href="https://www.instagram.com/jeno_natthaphat/" target="_blank" rel="noopener">Instagram</a>
+                    <a href="https://github.com/SeeScrap" target="_blank" rel="noopener">GitHub</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                © 2026 Natthaphat Chino (Jeno). All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ once: true, duration: 700 });
+
+        // ---- Project detail modal ----
+        (function () {
+            var modal = document.getElementById('projectModal');
+            var modalBody = document.getElementById('modalBody');
+
+            // Fill each block's media slot with a <video> or an <img>, and wire up click-to-open
+            function activateMedia() {
+                var anyMedia = false;
+
+                modalBody.querySelectorAll('.game-block').forEach(function (block) {
+                    var videoSrc = block.dataset.video;
+                    var imageSrc = block.dataset.image;
+                    var holder = block.querySelector('.gb-video');
+                    var hint = block.querySelector('.gb-hint');
+
+                    if (!videoSrc && !imageSrc) {
+                        // No media → single-column block, drop the empty slot & hint
+                        block.classList.add('gb-no-video');
+                        if (hint) hint.remove();
+                        return;
+                    }
+
+                    anyMedia = true;
+                    var media;
+
+                    if (videoSrc) {
+                        media = document.createElement('video');
+                        media.className = 'modal-video';
+                        media.src = videoSrc;
+                        media.muted = true;
+                        media.loop = true;
+                        media.autoplay = true;
+                        media.playsInline = true;
+                        media.setAttribute('playsinline', '');
+                        holder.appendChild(media);
+
+                        var p = media.play();
+                        if (p && p.catch) p.catch(function () { });
+                    } else {
+                        media = document.createElement('img');
+                        media.className = 'modal-image';
+                        media.src = imageSrc;
+                        media.alt = '';
+                        holder.appendChild(media);
+                    }
+
+                    var link = block.dataset.link;
+                    if (link && link !== '#') {
+                        media.style.cursor = 'pointer';
+                        media.addEventListener('click', function () {
+                            window.open(link, '_blank', 'noopener');
+                        });
+                    } else if (hint) {
+                        hint.remove();
+                    }
+                });
+
+                modal.classList.toggle('has-video', anyMedia);
+            }
+
+            function openModal(card) {
+                var detail = card.querySelector('.project-detail');
+                modalBody.innerHTML = detail ? detail.innerHTML : '';
+                activateMedia();
+
+                modal.hidden = false;
+                requestAnimationFrame(function () { modal.classList.add('open'); });
+                document.body.style.overflow = 'hidden';
+            }
+
+            function closeModal() {
+                modal.classList.remove('open');
+                document.body.style.overflow = '';
+                modalBody.querySelectorAll('video').forEach(function (v) { v.pause(); });
+                setTimeout(function () {
+                    modal.hidden = true;
+                    modalBody.innerHTML = '';   // remove videos so they stop downloading
+                }, 250);
+            }
+
+            // Open on card click / keyboard
+            document.querySelectorAll('.project-card').forEach(function (card) {
+                card.addEventListener('click', function () { openModal(card); });
+                card.addEventListener('keydown', function (e) {
+                    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openModal(card); }
+                });
+            });
+
+            // Close on backdrop click or Esc
+            modal.addEventListener('click', function (e) {
+                if (e.target === modal) closeModal();
+            });
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && !modal.hidden) closeModal();
+            });
+        })();
+    </script>
+</body>
+
+</html>

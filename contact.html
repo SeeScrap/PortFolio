@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — Jeno</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="main.css" />
+    <link rel="stylesheet" href="contact.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="theme.js"></script>
+    <script src="title-anim.js"></script>
+</head>
+
+<body>
+    <nav>
+        <div class="logo">
+            <img src="photo/Logo.png" alt="Logo" />
+        </div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about_me.html">About me</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html" class="active">Contact</a>
+        </div>
+
+        <div class="auth-links">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24" width="24" height="24"
+                aria-label="Toggle theme">
+                <path
+                    d="M21.75 15.32a.75.75 0 0 0-1.075-.854 7 7 0 0 1-9.96-7.969.75.75 0 0 0-1.068-.854A8.5 8.5 0 1 0 21.75 15.32Z" />
+            </svg>
+        </div>
+    </nav>
+
+    <div class="page-head">
+        <h1>Let's <span class="accent-text">Connect</span></h1>
+        <p>Find me on social media!</p>
+    </div>
+
+    <section class="section" style="padding-top: 30px;">
+        <div class="container">
+            <div class="contact-grid">
+                <a class="social-card" href="https://www.youtube.com/@seescrapgamer" target="_blank" rel="noopener"
+                    data-aos="fade-down" data-aos-offset="150">
+                    <img src="photo/youtube.png" alt="YouTube">
+                    <span>YouTube</span>
+                    <small>@seescrapgamer</small>
+                </a>
+                <a class="social-card" href="https://www.tiktok.com/@see_scrap" target="_blank" rel="noopener"
+                    data-aos="fade-up" data-aos-offset="150" data-aos-delay="100">
+                    <img src="photo/tiktok.png" alt="TikTok">
+                    <span>TikTok</span>
+                    <small>@see_scrap</small>
+                </a>
+                <a class="social-card" href="https://www.instagram.com/jeno_natthaphat/" target="_blank" rel="noopener"
+                    data-aos="fade-down" data-aos-offset="150" data-aos-delay="200">
+                    <img src="photo/ig.png" alt="Instagram">
+                    <span>Instagram</span>
+                    <small>@jeno_natthaphat</small>
+                </a>
+                <a class="social-card" href="https://github.com/SeeScrap" target="_blank" rel="noopener"
+                    data-aos="fade-up" data-aos-offset="150" data-aos-delay="300">
+                    <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                        <path
+                            d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z" />
+                    </svg>
+                    <span>GitHub</span>
+                    <small>@SeeScrap</small>
+                </a>
+                <a class="social-card" id="lineCard" href="photo/Line.jpg" target="_blank" rel="noopener"
+                    data-aos="fade-down" data-aos-offset="150" data-aos-delay="400">
+                    <img src="photo/LineIcon.png" alt="Line">
+                    <span>Line</span>
+                    <small>ID Line : QR Code</small>
+                </a>
+                <a class="social-card"
+                    href="https://mail.google.com/mail/?view=cm&fs=1&to=jeno.natthpahat@gmail.com" target="_blank"
+                    rel="noopener" data-aos="fade-up" data-aos-offset="150" data-aos-delay="500">
+                    <img src="photo/iconGmail.png" alt="Gmail">
+                    <span>Gmail</span>
+                    <small>jeno.natthpahat@gmail.com</small>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Line QR popup -->
+    <div class="lightbox" id="lineLightbox" aria-hidden="true">
+        <div class="line-popup">
+            <img src="photo/Line.jpg" alt="Line QR / ID">
+            <p>สแกน QR หรือเพิ่มเพื่อนทาง Line</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Jeno</h4>
+                    <p>Front-end developer from Thailand, building websites and learning every day.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Navigate</h4>
+                    <a href="index.html">Home</a>
+                    <a href="about_me.html">About me</a>
+                    <a href="projects.html">Projects</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Built with</h4>
+                    <p>HTML · CSS · JavaScript</p>
+                    <p>AOS · Google Fonts</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Find me</h4>
+                    <a href="https://www.youtube.com/@seescrapgamer" target="_blank" rel="noopener">YouTube</a>
+                    <a href="https://www.tiktok.com/@see_scrap" target="_blank" rel="noopener">TikTok</a>
+                    <a href="https://www.instagram.com/jeno_natthaphat/" target="_blank" rel="noopener">Instagram</a>
+                    <a href="https://github.com/SeeScrap" target="_blank" rel="noopener">GitHub</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                © 2026 Natthaphat Chino (Jeno). All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ once: true, duration: 700 });
+
+        // ---- Line QR popup ----
+        (function () {
+            var card = document.getElementById('lineCard');
+            var lb = document.getElementById('lineLightbox');
+            if (!card || !lb) return;
+
+            card.addEventListener('click', function (e) {
+                e.preventDefault();               // don't open the image in a new tab
+                lb.classList.add('open');
+                document.body.style.overflow = 'hidden';
+            });
+
+            function close() {
+                lb.classList.remove('open');
+                document.body.style.overflow = '';
+            }
+            lb.addEventListener('click', function (e) {
+                if (e.target === lb) close();     // only the dark backdrop closes it
+            });
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape') close();
+            });
+        })();
+    </script>
+</body>
+
+</html>

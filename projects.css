@@ -1,0 +1,270 @@
+/* Projects page */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 64px;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--card-glow);
+    transition: transform .25s;
+    cursor: pointer;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+}
+
+.project-card:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+.project-thumb {
+    display: grid;
+    place-items: center;
+    height: 150px;
+    font-size: 3.4rem;
+    background: linear-gradient(135deg, rgba(124, 92, 255, .18), rgba(34, 211, 238, .14));
+    border-bottom: 1px solid var(--border);
+}
+
+.project-body {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    flex: 1;
+}
+
+.project-body h3 {
+    font-family: 'Poppins', 'Segoe UI', sans-serif;
+    font-size: 1.2rem;
+}
+
+.project-body p {
+    color: var(--muted);
+    font-size: .95rem;
+}
+
+.project-more {
+    margin-top: auto;
+    padding-top: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--accent-2);
+    transition: transform .2s;
+}
+
+.project-card:hover .project-more {
+    transform: translateX(4px);
+}
+
+/* ===========================================================
+   Project detail modal
+   =========================================================== */
+.modal-overlay[hidden] {
+    display: none;
+}
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    background: rgba(0, 0, 0, .6);
+    backdrop-filter: blur(4px);
+    opacity: 0;
+    transition: opacity .25s ease;
+}
+
+.modal-overlay.open {
+    opacity: 1;
+}
+
+.modal {
+    width: 100%;
+    max-width: 560px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--card-glow);
+    padding: 30px;
+    position: relative;
+    transform: translateY(16px) scale(.97);
+    transition: transform .25s ease;
+    max-height: 90vh;
+    overflow-y: auto;
+    /* hide the scrollbar but keep scrolling */
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.modal::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+    display: none;
+}
+
+/* Wider + two columns when the project has a video */
+.modal-overlay.has-video .modal {
+    max-width: 1060px;
+}
+
+.modal-body {
+    display: flex;
+    flex-direction: column;
+}
+
+/* One game entry = text + video side by side */
+.game-block {
+    display: grid;
+    grid-template-columns: 0.72fr 1.28fr;
+    gap: 30px;
+    align-items: stretch;
+}
+
+/* stacked entries get a divider between them */
+.game-block+.game-block {
+    margin-top: 34px;
+    padding-top: 34px;
+    border-top: 1px solid var(--border);
+}
+
+/* video on the left instead of the right */
+.game-block.gb-video-left {
+    grid-template-columns: 1.28fr 0.72fr;
+}
+
+.game-block.gb-video-left .gb-video {
+    order: -1;
+}
+
+/* no video → single column */
+.game-block.gb-no-video {
+    grid-template-columns: 1fr;
+}
+
+.game-block.gb-no-video .gb-video {
+    display: none;
+}
+
+.gb-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+}
+
+.gb-video {
+    display: flex;
+    align-items: center;
+    min-width: 0;
+}
+
+.modal-overlay.open .modal {
+    transform: translateY(0) scale(1);
+}
+
+.modal-close {
+    position: absolute;
+    top: 14px;
+    right: 16px;
+    width: 36px;
+    height: 36px;
+    display: grid;
+    place-items: center;
+    background: transparent;
+    border: none;
+    color: var(--muted);
+    font-size: 28px;
+    line-height: 1;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: color .2s, background .2s;
+}
+
+.modal-close:hover {
+    color: var(--text);
+}
+
+.modal-thumb {
+    height: 120px;
+    display: grid;
+    place-items: center;
+    font-size: 3.2rem;
+    border-radius: 14px;
+    background: linear-gradient(135deg, rgba(124, 92, 255, .18), rgba(34, 211, 238, .14));
+    margin-bottom: 20px;
+}
+
+.gb-title {
+    font-family: 'Poppins', 'Segoe UI', sans-serif;
+    font-size: 1.5rem;
+    margin-bottom: 14px;
+}
+
+.gb-text .tag-list {
+    margin-bottom: 16px;
+}
+
+.gb-desc {
+    color: var(--muted);
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+.gb-hint {
+    color: var(--accent-2);
+    font-weight: 600;
+    font-size: .95rem;
+}
+
+.gb-list {
+    color: var(--muted);
+    line-height: 1.7;
+    padding-left: 1.2em;
+}
+
+.gb-list li {
+    margin-bottom: 10px;
+}
+
+.modal-video,
+.modal-image {
+    width: 100%;
+    max-height: 74vh;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+    background: #000;
+    display: block;
+}
+
+.modal-image {
+    object-fit: contain;
+}
+
+/* Stack back to one column on small screens */
+@media (max-width: 720px) {
+    .modal-overlay.has-video .modal {
+        max-width: 560px;
+    }
+
+    .game-block,
+    .game-block.gb-video-left {
+        grid-template-columns: 1fr;
+    }
+
+    .game-block.gb-video-left .gb-video {
+        order: 0;
+    }
+}
